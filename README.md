@@ -6,7 +6,7 @@ University of Milano-Bicocca - Department of Computer Science, Systematics and C
 
 **Published at [STAG 2026](https://www.stag-conference.org/) (Smart Tools and Applications in Graphics)**
 
-[[Paper]](https://doi.org/10.2312/stag.20261011) [[BibTeX]](#citation)
+[[Paper]](https://diglib.eg.org/items/61d684e4-4561-4d79-9831-739ac2ce9782) [[BibTeX]](#citation)
 
 ![EAGLE Teaser](assets/teaser.png)
 
